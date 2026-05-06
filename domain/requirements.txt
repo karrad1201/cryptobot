@@ -1,0 +1,10 @@
+shared @ git+https://github.com/CryptoBotTelegram/shared.git
+aiogram
+sqlalchemy
+uvicorn
+fastapi
+pydantic
+dotenv
+faststream
+faststream[redis]
+pymysql
